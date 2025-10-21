@@ -1,0 +1,7 @@
+# Static printer command bytes
+SAVE_AND_RESTART_BYTES = "1b1d294e0300700101"
+ENABLE_CLOUDPRNT_BYTES = "1b1d294e0300820101"
+
+# Dropdown options
+TLS12_OPTIONS = ["HIGH + MEDIUM", "MEDIUM"]
+TLS13_OPTIONS = ["Disable", "Enable"]
